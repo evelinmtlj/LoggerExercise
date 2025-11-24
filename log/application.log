@@ -1,0 +1,5 @@
+2025-11-24 13:05:55 DEBUG Main:17 - This is debug : ☕ 
+2025-11-24 13:05:55 INFO  Main:20 - This is info : ☕ 
+2025-11-24 13:05:55 WARN  Main:22 - This is warn : ☕ 
+2025-11-24 13:05:55 ERROR Main:23 - This is error : ☕ 
+2025-11-24 13:05:55 FATAL Main:24 - This is fatal : ☕ 
